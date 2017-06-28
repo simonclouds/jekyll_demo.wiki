@@ -1,3 +1,3 @@
 toc
 - [Home](Home)
-- [setup](setup)
+- [setup](how to set up)
