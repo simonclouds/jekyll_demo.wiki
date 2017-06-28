@@ -1,2 +1,3 @@
-[Home](Home)
-[setup](setup)
+toc
+- [Home](Home)
+- [setup](setup)
